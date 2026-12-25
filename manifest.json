@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/router-manager/main/router-manager-1.0.2.apk",
-  "sha256": "bcbdbd97f34637c376f99fc298a31e64606621a68b950195d1b3b85f5cdc7a0b",
-  "notes": "الدخول بقى من صفحة الراوتر نفسها زي المتصفح، والتطبيق بياخد الجلسة منها ويستخدمها في كل حاجة، ولو الجلسة انتهت بيفتحلك الصفحة تاني",
-  "builtAt": "2026-12-25T06:28:00Z"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/router-manager/main/router-manager-1.0.3.apk",
+  "sha256": "41ad7881da23cd0a37bd13562505632175a6f1830718d6d17c37e0c30e42b458",
+  "notes": "البيانات بقت بتيجي من صفحة الراوتر نفسها جوه التطبيق زي المتصفح، وكل خانة ليها حالة: تحميل أو قيمة أو رسالة بالسبب",
+  "builtAt": "2026-12-25T06:33:00Z"
 }
