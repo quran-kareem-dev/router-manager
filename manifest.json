@@ -1,8 +1,8 @@
 {
   "versionCode": 1,
   "versionName": "1.0",
-  "apkUrl": "https://github.com/quran-kareem-dev/router-manager/releases/latest/download/router-manager-1.0.apk",
-  "sha256": "ce93eff93d87214ca362de4b4dc8b24f49746b689e64c4d528deb322cdd166ba",
+  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/router-manager/main/router-manager.apk",
+  "sha256": "2cc5051e7831e96cf260da658392b3e2d8d42e93ced42cb783dc8b6ff8b6e7c1",
   "notes": "أول نسخة: قائمة الأجهزة، الحظر، الواي فاي، جدول النت من التليفون، الأدوات، والتحديث من جوه التطبيق",
   "builtAt": "2026-12-25T06:05:00Z"
 }
