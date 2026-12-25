@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/router-manager/main/router-manager.apk",
-  "sha256": "2cc5051e7831e96cf260da658392b3e2d8d42e93ced42cb783dc8b6ff8b6e7c1",
-  "notes": "أول نسخة: قائمة الأجهزة، الحظر، الواي فاي، جدول النت من التليفون، الأدوات، والتحديث من جوه التطبيق",
-  "builtAt": "2026-12-25T06:05:00Z"
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/router-manager/main/router-manager-1.0.1.apk",
+  "sha256": "0a796c9d36b92bfac7218fa7fc8a635ab3d701bffe48b1c4a9b0fa48f2af3dca",
+  "notes": "الدخول بقى بيجيب توكن جديد كل محاولة وبيعيد تاني لو الراوتر رد إن الصفحة انتهت، ورسايل الراوتر بقت تظهر مقروءة مش أكواد، وزرار إظهار الباسورد في الدخول والإعدادات",
+  "builtAt": "2026-12-25T06:22:00Z"
 }
